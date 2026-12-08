@@ -1,5 +1,1 @@
-# BeatSync Player PWA
-
-Di perangkat: buka URL di browser > Share > Add to Home Screen. Setelah kunjungan online pertama dan aset berhasil di-cache, antarmuka bisa dibuka offline. Musik harus dipilih ulang tiap sesi. File audio diproses lokal dan tidak diunggah.
-
-Catatan: Deteksi BPM adalah estimasi; klik metronom dapat perlu offset manual. Jangan mengandalkan pemutaran di background saat layar terkunci.
+BeatSync v3: manual BPM, click/woodblock/cowbell, separate music volume. Upload index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png to repository root, replacing older files. Existing app.js can remain but is not used by this build. GitHub Pages main / root. Reload twice if service worker cache retains previous version.
